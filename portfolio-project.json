@@ -1,0 +1,22 @@
+﻿{
+    "slug":  "phishing-shield",
+    "title":  "Phishing Shield",
+    "description":  "URL과 이메일 본문을 분석해 피싱 위험도를 판별하는 머신러닝 기반 탐지 서비스",
+    "category":  "AI Security",
+    "technologies":  [
+                         "python",
+                         "scikit-learn",
+                         "fastapi",
+                         "react",
+                         "redis",
+                         "docker"
+                     ],
+    "features":  [
+                     "URL lexical and domain feature extraction",
+                     "Email text classification",
+                     "Human-readable risk explanations",
+                     "Feedback loop for analyst corrections"
+                 ],
+    "repository":  "https://github.com/Jxino/phishing-shield",
+    "portfolioVisible":  true
+}

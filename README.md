@@ -1,27 +1,38 @@
-﻿# PayFlow API
+﻿# Phishing Shield
 
-결제 승인, 환불, 정산 내역을 관리하는 REST API 서버
+Phishing Shield classifies suspicious URLs and email content, then explains the indicators that contributed to each risk score.
 
-## Tech Stack
+> Portfolio concept project focused on practical AI and cybersecurity workflows.
 
-spring-boot, java, rest-api, mysql, security, payment
+## Core Features
 
-## Main Features
+- URL lexical and domain feature extraction
+- Email text classification
+- Human-readable risk explanations
+- Feedback loop for analyst corrections
 
-- Payment approval and cancellation workflow
-- Settlement history query API
-- Basic role-based access design
+## Technology
 
-## API Preview
+`python` | `scikit-learn` | `fastapi` | `react` | `redis` | `docker`
 
-`http
-GET /api/payflow-api
-`
+## Architecture
 
-## Run
+1. React provides the investigation workspace.
+1. FastAPI validates requests and orchestrates inference.
+1. Scikit-learn models score URL and message features.
+1. Redis caches recent verdicts and rate-limit state.
 
-`ash
-./gradlew bootRun
-`
+## Security Principles
 
-This repository is a portfolio dummy project prepared for a Spring Boot MVC portfolio assignment.
+- Strict URL and attachment validation
+- Request rate limiting
+- No raw email retention by default
+- Model feedback restricted to authenticated analysts
+
+## Project Status
+
+This repository contains a portfolio-ready system design and metadata set. The scope is intentionally limited to a demonstrable concept rather than a production deployment.
+
+## License
+
+MIT License
